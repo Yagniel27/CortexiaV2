@@ -27,7 +27,7 @@ const phases: Phase[] = [
     percentage: 5,
     pricePerToken: 0.02,
     tokensPerDollar: 50,
-    minUSD: 50,
+    minUSD: 0.000000001,
     maxUSD: 5000,
     hardcap: 1000000,
     isActive: true,
